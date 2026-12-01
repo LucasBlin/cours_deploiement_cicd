@@ -1,6 +1,6 @@
 # Déploiement & industrialisation d’un système IA — Master IA
 
-Présentation Reveal.js locale sur la mise en production et l’exploitation des systèmes à base de LLM et d’agents : déployer, surveiller, suivre en production, et maîtriser les coûts. Cours entièrement théorique de 2 h, avec deux exercices en binôme. Il complète les cours « Architectures & patterns des systèmes agentiques » (`../iut_mas`), « MCP & A2A » (`../cours_mcp_a2a`) et « Automatiser le développement avec l’IA : tests et chaîne de QA » (`../cours_ia_tests_qa`).
+Présentation Reveal.js locale sur la mise en production et l’exploitation des systèmes à base de LLM et d’agents : déployer, surveiller, suivre en production, et maîtriser les coûts. Cours entièrement théorique de 2 h, avec deux exercices en binôme. Il complète les cours « Architectures & patterns des systèmes agentiques » (`../iut_mas`) et « MCP & A2A » (`../cours_mcp_a2a`).
 
 Un fil rouge traverse le cours : l’assistant support fictif d’un site de vente en ligne (agent avec base d’aide et outil de suivi de commande, 200 000 conversations par mois).
 
