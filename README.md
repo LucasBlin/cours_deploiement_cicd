@@ -1,6 +1,6 @@
 # Déploiement & industrialisation d’un système IA — Master IA
 
-Présentation Reveal.js locale sur la mise en production et l’exploitation des systèmes à base de LLM et d’agents : déployer, surveiller, suivre en production, et maîtriser les coûts. Cours entièrement théorique de 2 h, avec deux exercices en binôme. Il complète les cours « Architectures & patterns des systèmes agentiques » (`../iut_mas`) et « MCP & A2A » (`../cours_mcp_a2a`).
+Présentation Reveal.js locale sur la mise en production et l’exploitation des systèmes à base de LLM et d’agents : déployer, surveiller, suivre en production, et maîtriser les coûts. Cours entièrement théorique de 2 h, avec deux exercices en binôme. Il complète les cours « Architectures & patterns des systèmes agentiques » (`../cours_systemes_agentiques`) et « MCP & A2A » (`../cours_mcp_a2a`).
 
 Un fil rouge traverse le cours : l’assistant support fictif d’un site de vente en ligne (agent avec base d’aide et outil de suivi de commande, 200 000 conversations par mois).
 
@@ -38,7 +38,7 @@ Vérifié les 27–30/11/2026 (à revérifier avant la séance, ces chiffres bou
 - OpenAI : Batch API −50 %, fenêtre de 24 h ; le guide de prompt caching calcule avec une lecture à 0,1 × et une écriture à 1,25 × (variable selon le modèle).
 - OpenTelemetry : conventions GenAI toujours au statut « development », déplacées dans le dépôt `open-telemetry/semantic-conventions-genai` (sans release stable) ; noms d’attributs susceptibles de changer.
 - Rapport DORA 2024 : ajout du taux de reprise (*Deployment Rework Rate*) dans Stabilité, reclassement du temps de rétablissement (*Failed Deployment Recovery Time*) dans Débit, et estimation de −1,5 % de débit et −7,2 % de stabilité par +25 % d’adoption IA.
-- Travaux cités : FrugalGPT (Chen et al., 2023, jusqu’à −98 % de coût), Judging LLM-as-a-Judge / MT-Bench (Zheng et al., 2023), constat Anthropic (2025, ≈ 4× agent seul et ≈ 15× multi-agents, déjà sourcé dans `../iut_mas`).
+- Travaux cités : FrugalGPT (Chen et al., 2023, jusqu’à −98 % de coût), Judging LLM-as-a-Judge / MT-Bench (Zheng et al., 2023), constat Anthropic (2025, ≈ 4× agent seul et ≈ 15× multi-agents, déjà sourcé dans `../cours_systemes_agentiques`).
 
 À revérifier avant chaque séance (marché mouvant) :
 
